@@ -5,3 +5,6 @@
 [新建工程-导入IJKMediaFramework，但是如果你初始化IJKFFMoviePlayerController报错](https://www.jianshu.com/p/9d99e3c85177)
 
 请用： libc++.tbd
+
+
+由于合成后的IJKMediaFramework文件过大，没能够上传到github，需要的可以自己合成
