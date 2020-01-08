@@ -7,4 +7,4 @@
 请用： libc++.tbd
 
 
-由于合成后的IJKMediaFramework文件过大，没能够上传到github，需要的可以自己合成
+由于合成后的IJKMediaFramework文件已上传至我网盘，链接:https://pan.baidu.com/s/1Qz45dWZZ80r1Aiyqx5zc_w  密码:4ceb
