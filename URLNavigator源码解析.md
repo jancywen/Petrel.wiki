@@ -61,3 +61,5 @@ func open(_ url: URLConvertible, context: Any? = nil) -> Bool
 
 #### URLMatcher
 还没有理解太透彻，稍后理解透彻了再补充上
+
+[应用实例Demo](https://github.com/jancywen/Petrel/blob/master/Petrel/Petrel/Modules/Guide/ViewController/URLNavigatorUsage/URLNavViewController.swift)
